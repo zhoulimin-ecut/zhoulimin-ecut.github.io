@@ -5,9 +5,9 @@ project:
 website:
   page-navigation: true
   title: "周利民 (Zhou Limin)"
-  site-url: https://nonname666.github.io/zhuye_test.github.io
+  site-url: https://nonname666.github.io/zhoulimin.github.io
   favicon: images/site-logo.png
-  repo-url: https://github.com/nonname666/zhuye_test.github.io
+  repo-url: https://github.com/nonname666/zhoulimin.github.io
   repo-actions: [edit, issue]
   
   page-footer:
