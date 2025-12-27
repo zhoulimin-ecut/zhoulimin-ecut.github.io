@@ -27,7 +27,7 @@ website:
       - text: "科研项目"
         href: projects.qmd
       - text: "教学情况"
-        href: teaching.md
+        href: teaching.qmd
       - text: "简历 (PDF)"
         href: CV.pdf
 
