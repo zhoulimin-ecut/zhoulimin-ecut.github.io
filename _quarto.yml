@@ -4,15 +4,15 @@ project:
   
 website:
   page-navigation: true
-  title: "Yujun Lian"
-  site-url: https://lianyujun.github.io
+  title: "周利民 (Zhou Limin)"
+  site-url: https://nonname666.github.io/zhuye_test.github.io
   favicon: images/site-logo.png
-  repo-url: https://github.com/lianyujun/lianyujun.github.io
+  repo-url: https://github.com/nonname666/zhuye_test.github.io
   repo-actions: [edit, issue]
   
   page-footer:
     left: |
-      [lianxh.cn](https://www.lianxh.cn)<br>
+      [东华理工大学](https://www.ecut.edu.cn/)<br>
     right: |
       Made with [Quarto](https://quarto.org/)<br>
     
@@ -20,19 +20,15 @@ website:
     background: "#A9CCE3"
     search: true
     right: 
-      - text: "Home"
+      - text: "主页"
         href: index.qmd
-      - text: "Publications"
+      - text: "论文成果"
         href: publications.qmd
-      - text: "Books"
-        href: books.qmd
-      - text: "Blogs"
-        href: blog.qmd
-      - text: "Codes"
-        href: codes.qmd
-      - text: "中文"
-        href: Chinese.qmd
-      - text: "CV"
+      - text: "科研项目"
+        href: projects.qmd
+      - text: "教学情况"
+        href: teaching.md
+      - text: "简历 (PDF)"
         href: CV.pdf
 
 format:

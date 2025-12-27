@@ -1,62 +1,49 @@
 ---
-title: "Yujun Lian"
-image: images/lianyujun_2025.png
+title: "周利民 (Zhou Limin)"
+image: images/my_photo.png
 about:
-  id: hero-heading
   template: trestles
-  image-width: 12em
   image-shape: round
+  image-width: 15em
   links:
     - icon: mailbox
-      text: arlionn@163.com
-      href: mailto:arlionn@163.com
-    - icon: github
-      text: arlionn
-      href: https://github.com/lianyujun
-    - icon: book
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=tlkDP2AAAAAJ
-    - icon: fingerprint
-      text: ORCID
-      href: https://orcid.org/0000-0002-2011-7535
-    - icon: brands zhihu
-      text: 知乎
-      href: https://www.zhihu.com/people/arlionn/
-    - icon: brands weibo
-      text: 微博
-      href: https://weibo.com/arlionn
-    - icon: brands xing
-      text: 小红书
-      href: https://www.xiaohongshu.com/user/profile/682968d9000000000a03da1a
-    - icon: solid user
-      text: 工作主页
-      href: https://lingnan.sysu.edu.cn/faculty/LianYujun
-    - icon: brands home
-      text: 连享会
-      href: https://www.lianxh.cn
-    - icon: 📝
-      text: CV
-      href: CV.pdf  
+      text: minglzh@sohu.com
+      href: mailto:minglzh@sohu.com
+    - icon: mortarboard
+      text: 论文成果
+      href: publications.qmd
+    - icon: journal-text
+      text: 科研项目
+      href: projects.qmd
+    - icon: file-earmark-person
+      text: 简历 (PDF)
+      href: CV.pdf
 ---
 
-::: {#hero-heading}
+## 个人简介
 
-Professor Lian's research interests lie in the field of causal inference methods and stochastic frontier analysis, with specific applications in investment, trade credit, and supply chain dynamics. He has been actively researching topics such as supply chain finance, leverage adjustment, trade credit, and innovation. He teaches courses in Financial Econometrics and Applied Econometrics. 
+**周利民**，男，博士，东华理工大学二级教授，博士/硕士生导师。澳大利亚新南威尔士大学访问学者 (2011.06-2012.06) 及俄罗斯国家镭研究院访问学者 (2018)。现任中国化学会核化学与环境放射化学分会委员。
 
-His teaching abilities have been highly regarded, as evidenced by his consecutive perfect teaching evaluations in the MBA corporate finance course over a span of three years. He was was awarded the title of *My Favorite Teacher* in 2022 by Lignan College. 
+入选江西省百千万人才工程，连续多年入选 Elsevier 中国高被引学者。主要研究方向涉及功能材料、电吸附/吸附及生物质利用等。主持国家自然科学基金项目 5 项，江西省自然科学基金重点项目等省级项目多项。获江西省自然科学奖 2 项，发表 SCI 论文 50 余篇，授权发明专利 10 余项。
 
-With his expertise in applied econometrics, he has made significant contributions to the [Stata](https://www.stata.com/) community by developing several popular packages, including `winsor2`, `xtbalance`, `bdiff`, and `sftt`, which have been widely used by researchers in various fields. He is one of the initiators of the Chinese Stata Users Group Meeting, which is one of the imporat meeting of Stata Corporation. He has been invited several times as a guest speaker to deliver keynote speeches ([2018th](https://www.stata.com/meeting/china18/), [2020th](https://www.stata.com/meeting/china20-Uone-Tech/), [2021th](https://www.stata.com/meeting/china21-Uone-Tech/), [2022th](https://www.stata.com/meeting/china22-Uone-Tech/), [2023th](https://www.stata.com/meeting/china23-Uone-Tech/)).
+## 联系方式
 
-He is also the founder of the website <https://www.lianxh.cn>, one of the largest academic websites in mainland China specializing in management and economics. Currently, it has published over 1300 articles introducing econometric and statistical methods. The WeChat official account lianxh_cn, established based on this website, has accumulated over 280,000 subscribers, with a total reading volume exceeding 20 million and a daily average reading volume exceeding 10,000.
+- **职称**：教授 (二级)
+- **单位**：东华理工大学 化学与材料学院
+- **邮箱**：minglzh@sohu.com
+- **电话**：13217043386
 
+## 教育及工作背景
 
-## Background
+- 2001.03-至今：东华理工大学，化学与材料学院，教授
+- 2011.06-2012.06：澳大利亚新南威尔士大学，化工学院，访问学者
+- 2017.03：俄罗斯国家镭研究院，访问学者
+- 2005.03-2008.03：天津大学，化工学院化学工程系，博士 (导师：王一平)
+- 1998.09-2001.03：天津科技大学，海洋科学学院化工系，硕士 (导师：张士宾)
+- 1990.09-1994.07：天津科技大学，海洋科学学院化工系，学士
 
-- Jan 2024 - Aug 2024: Visiting Professor, DeGroote School of Business, McMaster Univeristy. 
-- Aug 2015 - Jan 2016: Visiting Scholar, MIT Sloan School of Management, Massachusetts Institute of Technology
-- 2011 - Present: Associate Professor, Lingnan College, Sun Yat-sen University, specializing in Quantitative Economics
-- 2007-2010: Lecturer, Department of Finance, Lingnan College, Sun Yat-sen University
-- 2001-2007: Ph.D. in Economics, Xi'an Jiaotong University, China, specializing in Econometrics
-- 1997-2001: Bachelor of Engineering, Xi'an Jiaotong University, China, majoring in Materials Science.
+## 研究兴趣
 
-:::
+- 功能材料
+- 电吸附/吸附
+- 生物质利用
