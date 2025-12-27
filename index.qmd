@@ -11,13 +11,13 @@ about:
       href: mailto:minglzh@sohu.com
     - icon: mortarboard
       text: 论文成果
-      href: publications.qmd
+      href: https://nonname666.github.io/zhoulimin.github.io/publications.html
     - icon: journal-text
       text: 科研项目
-      href: projects.qmd
+      href: https://nonname666.github.io/zhoulimin.github.io/projects.html
     - icon: file-earmark-person
       text: 简历 (PDF)
-      href: CV.pdf
+      href: https://nonname666.github.io/zhoulimin.github.io/CV.pdf
 ---
 
 ## 个人简介

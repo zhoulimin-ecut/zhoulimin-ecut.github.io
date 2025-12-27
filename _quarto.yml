@@ -8,7 +8,6 @@ website:
   site-url: https://nonname666.github.io/zhoulimin.github.io
   favicon: images/site-logo.png
   repo-url: https://github.com/nonname666/zhoulimin.github.io
-  repo-actions: [edit, issue]
   
   page-footer:
     left: |
@@ -18,7 +17,7 @@ website:
     
   navbar: 
     background: "#A9CCE3"
-    search: true
+    search: false
     right: 
       - text: "主页"
         href: index.qmd
