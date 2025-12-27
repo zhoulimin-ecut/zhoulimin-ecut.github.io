@@ -1,6 +1,6 @@
 ---
 title: "周利民 (Zhou Limin)"
-image: images/my_photo.png
+image: images\OIP.webp
 about:
   template: trestles
   image-shape: round
